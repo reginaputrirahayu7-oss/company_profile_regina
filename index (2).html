@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kopi Senja – Company Profile</title>
+<meta name="description" content="Kopi Senja: kedai dan roastery kopi lokal Indonesia.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;800&family=Nunito+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#FBF6F0; --ink:#2A1A14; --muted:#6E5A50; --accent:#C2410C; --deep:#3B1F14; --soft:#F0E2D3; --line:#E3D2C0;
+}
+@media (prefers-color-scheme: dark){
+  :root{--bg:#1D120E; --ink:#F6EBDD; --muted:#BBA597; --accent:#F59E5B; --deep:#120A07; --soft:#2B1B14; --line:#3E2A20;}
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font-family:'Nunito Sans',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65}
+h1,h2,h3{font-family:'Fraunces',Georgia,serif;line-height:1.15}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line);z-index:5}
+nav{display:flex;justify-content:space-between;align-items:center;padding:14px 0;gap:16px;flex-wrap:wrap}
+.logo{font-family:'Fraunces',serif;font-weight:800;font-size:1.3rem;text-decoration:none}
+nav ul{display:flex;gap:20px;list-style:none;padding:0;flex-wrap:wrap}
+nav a{text-decoration:none;color:var(--muted);font-weight:600}
+nav a:hover{color:var(--accent)}
+.hero{padding:80px 0 70px;display:grid;gap:28px}
+.hero h1{font-size:clamp(2.4rem,7vw,4.6rem);font-weight:800;max-width:14ch}
+.hero p{max-width:52ch;color:var(--muted);font-size:1.1rem}
+.btn{display:inline-block;background:var(--accent);color:#fff;padding:13px 26px;border-radius:6px;text-decoration:none;font-weight:600;width:fit-content}
+.btn:hover{filter:brightness(.92)}
+section{padding:64px 0;border-top:1px solid var(--line)}
+section h2{font-size:clamp(1.7rem,4vw,2.4rem);margin-bottom:20px}
+.about{display:grid;gap:28px;grid-template-columns:1.3fr 1fr}
+.about p{max-width:60ch;color:var(--muted)}
+.stats{background:var(--soft);padding:24px;border-radius:10px;display:grid;gap:14px;align-content:start}
+.stats b{font-family:'Fraunces',serif;font-size:1.8rem;display:block}
+.grid{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.card{background:var(--soft);padding:24px;border-radius:10px}
+.card h3{font-size:1.25rem;margin-bottom:8px}
+.card p{color:var(--muted)}
+.vm{background:var(--deep);color:#F6EBDD;border-radius:10px;padding:32px;display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.vm h3{margin-bottom:6px;color:#F59E5B}
+ul.list{padding-left:18px;color:var(--muted)}
+.team .card{text-align:center}
+.avatar{width:68px;height:68px;border-radius:50%;background:var(--accent);color:#fff;display:grid;place-items:center;font-family:'Fraunces',serif;font-size:1.4rem;margin:0 auto 12px}
+form{display:grid;gap:12px;max-width:480px}
+label{font-weight:600}
+input,textarea{font:inherit;padding:11px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);width:100%}
+.contact{display:grid;gap:32px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+footer{background:var(--deep);color:#BBA597;text-align:center;padding:26px 20px;font-size:.95rem}
+@media(max-width:720px){.about{grid-template-columns:1fr}.hero{padding:52px 0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <nav aria-label="Navigasi utama">
+      <a class="logo" href="#beranda">Kopi Senja</a>
+      <ul>
+        <li><a href="#tentang">Tentang</a></li>
+        <li><a href="#layanan">Layanan</a></li>
+        <li><a href="#tim">Tim</a></li>
+        <li><a href="#kontak">Kontak</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap" id="beranda" style="border-top:0">
+    <h1>Kopi lokal, diseduh dengan sepenuh hati.</h1>
+    <p>Kopi Senja adalah roastery dan kedai kopi yang bekerja langsung dengan petani di Jawa Barat sejak 2018.</p>
+    <a class="btn" href="#kontak">Hubungi kami</a>
+  </section>
+
+  <section id="tentang">
+    <div class="wrap about">
+      <div>
+        <h2>Tentang perusahaan</h2>
+        <p>Kopi Senja berdiri di Bandung pada 2018. Kami membeli biji kopi langsung dari petani, menyangrainya dalam batch kecil, dan menyajikannya segar di kedai maupun lewat pengiriman ke seluruh Indonesia.</p>
+        <p style="margin-top:12px">Kami percaya kopi yang baik dimulai dari petani yang dihargai dengan adil.</p>
+      </div>
+      <div class="stats" aria-label="Fakta singkat">
+        <div><b>2018</b>Tahun berdiri</div>
+        <div><b>12</b>Petani mitra</div>
+        <div><b>3</b>Cabang kedai</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="visi">
+    <div class="wrap">
+      <div class="vm">
+        <div><h3>Visi</h3><p>Menjadi merek kopi lokal yang dipercaya karena kualitas dan keadilan bagi petani.</p></div>
+        <div><h3>Misi</h3>
+          <ul class="list" style="color:inherit"><li>Membeli kopi langsung dari petani.</li><li>Menjaga kualitas di setiap sangrai.</li><li>Menyediakan ruang yang nyaman untuk semua orang.</li></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="layanan">
+    <div class="wrap">
+      <h2>Layanan kami</h2>
+      <div class="grid">
+        <article class="card"><h3>Kedai kopi</h3><p>Minuman espresso dan manual brew di tiga cabang kami.</p></article>
+        <article class="card"><h3>Biji kopi</h3><p>Biji sangrai segar dalam kemasan 250 g dan 1 kg.</p></article>
+        <article class="card"><h3>Pesanan kantor</h3><p>Paket langganan kopi bulanan untuk tim dan acara.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="tim" class="team">
+    <div class="wrap">
+      <h2>Tim kami</h2>
+      <div class="grid">
+        <article class="card"><div class="avatar" aria-hidden="true">A</div><h3>Andi Pratama</h3><p>Pendiri &amp; Head Roaster</p></article>
+        <article class="card"><div class="avatar" aria-hidden="true">S</div><h3>Sari Dewi</h3><p>Manajer Operasional</p></article>
+        <article class="card"><div class="avatar" aria-hidden="true">R</div><h3>Rizky Maulana</h3><p>Kepala Barista</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="kontak">
+    <div class="wrap contact">
+      <div>
+        <h2>Kontak</h2>
+        <p>Jl. Braga No. 10, Bandung, Jawa Barat</p>
+        <p>Email: halo@kopisenja.example</p>
+        <p>Telepon: 0812-3456-7890</p>
+        <p>Buka setiap hari, 08.00–21.00 WIB</p>
+      </div>
+      <form id="form" onsubmit="return kirim(event)">
+        <label for="nama">Nama</label>
+        <input id="nama" required>
+        <label for="email">Email</label>
+        <input id="email" type="email" required>
+        <label for="pesan">Pesan</label>
+        <textarea id="pesan" rows="4" required></textarea>
+        <button class="btn" type="submit" style="border:0;cursor:pointer;font:inherit;font-weight:600">Kirim pesan</button>
+        <p id="status" role="status"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>&copy; 2026 Kopi Senja. Dibuat untuk tugas sekolah.</footer>
+
+<script>
+function kirim(e){
+  e.preventDefault();
+  document.getElementById('status').textContent='Terima kasih, pesan kamu sudah tercatat.';
+  e.target.reset();
+  return false;
+}
+</script>
+</body>
+</html>
